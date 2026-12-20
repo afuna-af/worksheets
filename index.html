@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afuna</title>
+<meta name="claude:search" content="Toko online untuk menjual worksheet PDF siap cetak bagi anak TK dan SD. Pengunjung menyaring katalog per mata pelajaran dan jenjang, membuka detail isi, lalu membayar lewat link checkout yang langsung memberi file dan mengirim link unduhan ke WhatsApp. Tampilan cerah seperti buku tulis bergaris dengan ilustrasi tumpukan lembar kerja dan pensil.">
+<meta name="description" content="Worksheet PDF siap cetak untuk TK dan SD. Bayar pakai QRIS, transfer bank atau e-wallet, file langsung diunduh dan dikirim ke WhatsApp.">
+<meta property="og:title" content="Afuna: worksheet siap cetak">
+<meta property="og:description" content="Worksheet PDF untuk TK dan SD. File langsung bisa diunduh setelah bayar.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="promo" class="promo" hidden>
+  <span id="promo-teks"></span>
+  <span class="timer" id="promo-timer"></span>
+</div>
+
+<header class="top">
+  <a class="logo" href="#top" id="logo">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="3" width="20" height="26" rx="3" fill="var(--red)"/><path d="M10 11h10M10 16h10M10 21h6" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M22 26l6-12 2 1-6 12-2.6 1.6z" fill="var(--sun)" stroke="var(--ink)" stroke-width="1.2"/></svg>
+    <span id="nama-toko">Afuna</span>
+  </a>
+  <nav>
+    <a href="#katalog">Katalog</a>
+    <a href="#cara">Cara beli</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn small" href="#katalog">Belanja</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero band">
+    <div class="hero-text">
+      <h1 id="tagline">Worksheet siap cetak untuk belajar di rumah dan di kelas</h1>
+      <p id="deskripsi" class="lead">Worksheet PDF yang rapi dan sesuai kurikulum. Begitu bayar, file langsung bisa diunduh dan dikirim ke WhatsApp Anda.</p>
+      <div class="cta">
+        <a class="btn" href="#katalog">Lihat katalog</a>
+        <a class="btn ghost" id="hero-gratis" href="#gratis">Coba gratis</a>
+      </div>
+      <ul class="trust">
+        <li>Bayar QRIS, transfer bank, e-wallet</li>
+        <li>File langsung diunduh + dikirim ke WhatsApp</li>
+        <li>Dicetak di kertas A4, sepuasnya</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 440">
+        <ellipse cx="270" cy="410" rx="210" ry="18" fill="var(--shadow)"/>
+        <g transform="rotate(-9 210 220)">
+          <rect x="70" y="60" width="250" height="330" rx="10" fill="#1f6feb"/>
+          <rect x="70" y="60" width="250" height="330" rx="10" fill="url(#sheen)"/>
+        </g>
+        <g transform="rotate(4 300 220)">
+          <rect x="170" y="44" width="250" height="330" rx="10" fill="#ffc928"/>
+          <rect x="190" y="70" width="120" height="16" rx="8" fill="#fff" opacity=".7"/>
+        </g>
+        <g transform="rotate(-2 260 230)">
+          <rect x="118" y="70" width="270" height="340" rx="10" fill="#fff" stroke="#d9d4cc" stroke-width="2"/>
+          <rect x="118" y="70" width="270" height="62" rx="10" fill="var(--red)"/>
+          <rect x="118" y="112" width="270" height="20" fill="var(--red)"/>
+          <text x="140" y="110" font-family="Fredoka, sans-serif" font-size="28" font-weight="700" fill="#fff">Ayo berhitung!</text>
+          <g font-family="Fredoka, sans-serif" font-size="26" font-weight="600" fill="#2a2420">
+            <text x="146" y="182">3 + 4 =</text>
+            <text x="146" y="236">8 − 5 =</text>
+            <text x="146" y="290">6 + 2 =</text>
+          </g>
+          <rect x="262" y="156" width="56" height="38" rx="8" fill="none" stroke="#1f6feb" stroke-width="3" stroke-dasharray="6 5"/>
+          <text x="279" y="185" font-family="Fredoka, sans-serif" font-size="28" font-weight="700" fill="#1f6feb">7</text>
+          <rect x="262" y="210" width="56" height="38" rx="8" fill="none" stroke="#c7c0b6" stroke-width="3" stroke-dasharray="6 5"/>
+          <rect x="262" y="264" width="56" height="38" rx="8" fill="none" stroke="#c7c0b6" stroke-width="3" stroke-dasharray="6 5"/>
+          <g fill="#ffc928" stroke="#2a2420" stroke-width="2">
+            <circle cx="160" cy="350" r="14"/><circle cx="196" cy="350" r="14"/><circle cx="232" cy="350" r="14"/>
+          </g>
+          <circle cx="268" cy="350" r="14" fill="#ef4d32" stroke="#2a2420" stroke-width="2"/>
+          <path d="M330 340l14 14 26-30" fill="none" stroke="#2b9a66" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(38 420 250)">
+          <rect x="400" y="120" width="34" height="230" fill="#ffc928" stroke="#2a2420" stroke-width="3"/>
+          <rect x="400" y="120" width="12" height="230" fill="#ffe17a"/>
+          <rect x="400" y="96" width="34" height="28" rx="6" fill="#f28da2" stroke="#2a2420" stroke-width="3"/>
+          <rect x="398" y="120" width="38" height="12" fill="#b9b2a8" stroke="#2a2420" stroke-width="3"/>
+          <path d="M400 350l17 44 17-44z" fill="#f3d2a2" stroke="#2a2420" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M411 380l6 14 6-14z" fill="#2a2420"/>
+        </g>
+        <g fill="var(--sun)"><path d="M60 60l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/><path d="M470 40l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/></g>
+        <defs><linearGradient id="sheen" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+      </svg>
+    </div>
+  </section>
+
+  <section class="pay band">
+    <p>Pembayaran aman diproses otomatis</p>
+    <ul>
+      <li>QRIS</li><li>E-wallet</li><li>Transfer bank</li>
+    </ul>
+  </section>
+
+  <section id="katalog" class="band katalog">
+    <div class="head">
+      <h2>Katalog worksheet</h2>
+      <div class="tools">
+        <label class="search"><span class="sr">Cari worksheet</span>
+          <input id="cari" type="search" placeholder="Cari, misalnya: penjumlahan" autocomplete="off">
+        </label>
+        <label><span class="sr">Urutkan</span>
+          <select id="urut">
+            <option value="pop">Paling cocok</option>
+            <option value="murah">Harga termurah</option>
+            <option value="mahal">Harga tertinggi</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="chips" id="chip-kat" role="group" aria-label="Kategori"></div>
+    <div class="chips" id="chip-jen" role="group" aria-label="Jenjang"></div>
+    <p class="demo-note" id="demo-note" hidden>Produk, harga dan link di halaman ini masih contoh. Ganti di file config.js.</p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="kosong" hidden>Belum ada worksheet yang cocok. Coba kata kunci lain.</p>
+  </section>
+
+  <section id="gratis" class="band gratis">
+    <div>
+      <h2 id="gratis-judul">Ambil 10 halaman worksheet gratis</h2>
+      <p id="gratis-isi">Contoh isi dari paket Calistung dan Matematika.</p>
+      <a class="btn sun" id="gratis-link" href="#" target="_blank" rel="noopener">Ambil gratis sekarang</a>
+    </div>
+    <svg viewBox="0 0 200 140" aria-hidden="true"><rect x="40" y="22" width="120" height="96" rx="10" fill="#fff"/><path d="M40 32l60 46 60-46" fill="none" stroke="var(--red)" stroke-width="8" stroke-linejoin="round"/><rect x="58" y="6" width="84" height="60" rx="6" fill="var(--sun)" transform="rotate(-6 100 36)"/><path d="M70 30h50M70 44h34" stroke="#2a2420" stroke-width="5" stroke-linecap="round" transform="rotate(-6 100 36)"/></svg>
+  </section>
+
+  <section id="cara" class="band cara">
+    <h2>Cara beli, kurang dari 2 menit</h2>
+    <ol class="steps">
+      <li><b>Pilih worksheet</b><span>Klik Beli pada produk yang Anda mau.</span></li>
+      <li><b>Bayar</b><span>Isi nama dan nomor WhatsApp, lalu bayar dengan QRIS, transfer atau e-wallet.</span></li>
+      <li><b>Unduh file</b><span>Tombol unduh langsung muncul di layar, dan link file otomatis dikirim ke WhatsApp Anda.</span></li>
+      <li><b>Cetak di kertas A4</b><span>Pilih kertas A4 dan skala 100% saat mencetak, di rumah atau di fotokopian terdekat.</span></li>
+    </ol>
+  </section>
+
+  <section id="testimoni" class="band testi" hidden>
+    <h2>Kata mereka yang sudah pakai</h2>
+    <div class="testi-grid" id="testi-grid"></div>
+  </section>
+
+  <section id="faq" class="band faq">
+    <h2>Pertanyaan yang sering ditanyakan</h2>
+    <div id="faq-list"></div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <div>
+    <b id="foot-nama">Afuna</b>
+    <p>Worksheet digital untuk orang tua dan guru.</p>
+  </div>
+  <div class="foot-links">
+    <a id="foot-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+    <a id="foot-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+    <span id="foot-email"></span>
+  </div>
+  <p class="copy">© <span id="tahun"></span> <span id="foot-nama2"></span>. File hanya untuk pemakaian pribadi, tidak untuk dijual ulang.</p>
+</footer>
+
+<a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span>Tanya admin</span>
+</a>
+
+<dialog id="detail" aria-labelledby="d-judul">
+  <form method="dialog" class="x"><button aria-label="Tutup">×</button></form>
+  <div class="d-wrap">
+    <div class="d-cover" id="d-cover"></div>
+    <div class="d-body">
+      <p class="meta" id="d-meta"></p>
+      <h3 id="d-judul"></h3>
+      <p id="d-ringkas"></p>
+      <h4>Isi file</h4>
+      <ul id="d-isi"></ul>
+      <p class="a4"><b>Wajib dicetak di kertas A4.</b> Saat mencetak, pilih ukuran kertas A4 dan skala 100% (Actual size) agar garis dan kotak jawaban tidak terpotong atau mengecil.</p>
+      <div class="price big" id="d-harga"></div>
+      <a class="btn wide" id="d-beli" href="#" target="_blank" rel="noopener">Beli sekarang</a>
+      <a class="btn ghost wide" id="d-wa" href="#" target="_blank" rel="noopener">Tanya dulu via WhatsApp</a>
+      <p class="fine">Setelah bayar, file langsung bisa diunduh di layar dan link-nya dikirim ke WhatsApp Anda.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="zoom" aria-label="Contoh halaman diperbesar">
+  <form method="dialog" class="x"><button aria-label="Tutup">×</button></form>
+  <figure class="z-fig"><img id="z-img" alt="" draggable="false"></figure>
+  <div class="z-bar">
+    <button type="button" class="gal-nav" data-zstep="-1" aria-label="Halaman sebelumnya">‹</button>
+    <span id="z-n"></span>
+    <button type="button" class="gal-nav" data-zstep="1" aria-label="Halaman berikutnya">›</button>
+  </div>
+</dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
