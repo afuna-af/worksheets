@@ -63,7 +63,10 @@
       <text x="200" y="262" text-anchor="middle" font-family="Nunito,sans-serif" font-size="20" font-weight="800" fill="#fff" opacity=".92">${esc(p.jenjang)} · ${esc(p.halaman)} halaman</text>
     </svg>`;
 
-  const soon = (p) => !p.checkout;
+  const prev = (p) => (Array.isArray(p.preview) ? p.preview.filter(Boolean) : []);
+  const soon = (p) => !p.checkout && !p.viaWa;
+  const waMinta = (p) => wa(`Halo admin ${T.nama}, saya mau minta "${p.judul}" ya.`);
+  const buyUrl = (p) => (p.viaWa ? waMinta(p) : withUtm(p.checkout));
   const soonWa = (p) => wa(`Halo admin, tolong kabari saya kalau "${p.judul}" sudah tersedia ya.`);
   const priceHtml = (p) => {
     if (!p.harga) return "Gratis";
@@ -105,7 +108,12 @@
   if (T.gratis && T.gratis.judul) {
     $("gratis-judul").textContent = T.gratis.judul;
     $("gratis-isi").textContent = T.gratis.isi;
-    if (T.gratis.link) $("gratis-link").href = withUtm(T.gratis.link);
+    const gp = T.produk.find((p) => p.id === T.gratis.produk);
+    if (gp && prev(gp).length) { $("gratis-lihat").hidden = false; $("gratis-lihat").dataset.open = gp.id; }
+    if (T.gratis.viaWa) {
+      $("gratis-link").href = wa(`Halo admin ${T.nama}, saya mau minta "${T.gratis.judul}" ya.`);
+      $("gratis-link").textContent = "Minta lewat WhatsApp";
+    } else if (T.gratis.link) $("gratis-link").href = withUtm(T.gratis.link);
     else {
       const g = $("gratis-link");
       g.removeAttribute("href");
@@ -162,7 +170,7 @@
           <div class="row">
             <button class="btn ghost" type="button" data-open="${esc(p.id)}">${prev(p).length ? "Lihat isi" : "Detail"}</button>
             ${soon(p) ? `<a class="btn sun" href="${esc(soonWa(p))}" target="_blank" rel="noopener">Kabari saya</a>`
-              : `<a class="btn" href="${esc(withUtm(p.checkout))}" target="_blank" rel="noopener" data-buy="${esc(p.id)}">${p.harga ? "Beli" : "Ambil gratis"}</a>`}
+              : `<a class="btn" href="${esc(buyUrl(p))}" target="_blank" rel="noopener" data-buy="${esc(p.id)}">${p.harga ? "Beli" : p.viaWa ? "Minta via WA" : "Ambil gratis"}</a>`}
           </div>
         </div>
       </article>`).join("");
@@ -174,7 +182,6 @@
   /* ---------- Detail produk (bisa dibagikan: alamat#p-idproduk) ---------- */
   const dlg = $("detail");
   const zdlg = $("zoom");
-  const prev = (p) => (Array.isArray(p.preview) ? p.preview.filter(Boolean) : []);
   let cur = { imgs: [], i: 0, judul: "" };
 
   /* ---------- Galeri contoh halaman ---------- */
@@ -240,8 +247,10 @@
     $("d-ringkas").textContent = p.ringkas;
     $("d-isi").innerHTML = (p.isi || []).map((x) => `<li>${esc(x)}</li>`).join("");
     $("d-harga").innerHTML = priceHtml(p);
-    $("d-beli").href = soon(p) ? soonWa(p) : withUtm(p.checkout);
-    $("d-beli").textContent = soon(p) ? "Segera hadir · kabari saya via WhatsApp" : p.harga ? "Beli sekarang" : "Ambil gratis sekarang";
+    $("d-beli").href = soon(p) ? soonWa(p) : buyUrl(p);
+    $("d-beli").textContent = soon(p) ? "Segera hadir · kabari saya via WhatsApp" : p.harga ? "Beli sekarang" : p.viaWa ? "Minta gratis lewat WhatsApp" : "Ambil gratis sekarang";
+    $("d-wa").hidden = !!p.viaWa;
+    $("d-fine").textContent = p.viaWa ? "File dikirim admin lewat chat WhatsApp." : "Setelah bayar, file langsung bisa diunduh di layar dan link-nya dikirim ke WhatsApp Anda.";
     $("d-beli").classList.toggle("sun", soon(p));
     if (soon(p)) delete $("d-beli").dataset.buy; else $("d-beli").dataset.buy = p.id;
     $("d-wa").href = wa(`Halo admin, saya tertarik dengan "${p.judul}" (${rp(p.harga)}). Boleh tanya dulu?`);

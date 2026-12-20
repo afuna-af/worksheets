@@ -162,3 +162,4 @@ dialog::backdrop{background:rgba(20,14,8,.6)}
 .row .btn{white-space:nowrap;font-size:16px}
 .peek{top:12px;bottom:auto}
 .btn.off{opacity:.75;cursor:default;transform:none}
+.gratis .btn.ghost{color:#fff;border-color:#fff}

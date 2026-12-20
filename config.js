@@ -28,8 +28,10 @@ window.TOKO = {
   // Worksheet gratis untuk mengumpulkan kontak (nomor WA) calon pembeli.
   // Buat produk harga Rp0 di Lynk.id, lalu tempel link-nya di sini.
   gratis: {
-    judul: "", // isi, misalnya "Ambil 10 halaman worksheet gratis", untuk menampilkan bagian ini
-    isi: "10 halaman contoh dari Calistung Ceria TK dan Matematika Kelas 1. Cocok untuk mencoba dulu sebelum membeli.",
+    judul: "Ambil 10 halaman worksheet gratis", // kosongkan ("") untuk menyembunyikan bagian ini
+    isi: "10 halaman contoh dari Calistung Ceria TK dan Matematika Kelas 1 Semester 2. Klik tombol di bawah, kirim pesannya, dan admin akan mengirim file PDF-nya lewat WhatsApp.",
+    viaWa: true, // true = tombol membuka chat WhatsApp untuk meminta file
+    produk: "worksheet-gratis", // produk di katalog yang dipakai untuk tombol Lihat isi
     link: "", // isi dengan link produk Rp0 di Lynk.id untuk menampilkan bagian ini
   },
 
@@ -37,7 +39,7 @@ window.TOKO = {
   ga4: "", // contoh: "G-XXXXXXX"
   metaPixel: "", // contoh: "123456789012345"
 
-  kategori: ["Calistung", "Matematika", "Bahasa Inggris", "Sains", "Hijaiyah & Islami", "Paket mini", "Paket hemat"],
+  kategori: ["Gratis", "Calistung", "Matematika", "Bahasa Inggris", "Sains", "Hijaiyah & Islami", "Paket mini", "Paket hemat"],
   jenjang: ["TK", "SD 1-3", "SD 4-6"],
 
   // Daftar produk. "checkout" = link pembayaran dari Lynk.id / Scalev / Mayar / Payhip.
@@ -47,6 +49,28 @@ window.TOKO = {
   // preview = daftar gambar contoh halaman, misalnya ["preview/calistung-tk-1.jpg", "preview/calistung-tk-2.jpg"].
   //           Simpan gambarnya di folder preview. Kosongkan [] jika belum ada; galeri otomatis tersembunyi.
   produk: [
+    {
+      id: "worksheet-gratis",
+      judul: "Worksheet Gratis 10 Halaman",
+      kategori: "Gratis",
+      jenjang: "TK",
+      harga: 0,
+      hargaCoret: 0,
+      halaman: 12,
+      label: "Gratis",
+      warna: "#ef4d32",
+      ikon: "abc",
+      ringkas: "10 halaman contoh dari Calistung Ceria TK dan Matematika Kelas 1 Semester 2. Diminta lewat WhatsApp, gratis.",
+      isi: [
+        "Huruf, angka dan berhitung (TK)",
+        "Suku kata dan mewarnai (TK)",
+        "Penjumlahan dan pengurangan (SD 1)",
+        "Soal cerita, jam dan bangun datar (SD 1)",
+      ],
+      viaWa: true, // tombol membuka chat WhatsApp, file dikirim admin
+      checkout: "",
+      preview: ["preview/worksheet-gratis-1.jpg", "preview/worksheet-gratis-2.jpg", "preview/worksheet-gratis-3.jpg", "preview/worksheet-gratis-4.jpg", "preview/worksheet-gratis-5.jpg", "preview/worksheet-gratis-6.jpg"],
+    },
     {
       id: "calistung-tk",
       judul: "Calistung Ceria TK",
