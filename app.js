@@ -52,6 +52,9 @@
     pensil: '<g transform="rotate(-35 200 160)"><rect x="140" y="140" width="120" height="34" fill="#fff"/><path d="M260 140l36 17-36 17z" fill="#ffe2b8"/><rect x="124" y="140" width="18" height="34" fill="#ffd1dc"/></g>',
     bulan: '<path d="M232 104a62 62 0 1 0 0 116a50 50 0 1 1 0-116z" fill="#fff"/><path d="M262 118l6 14 15 2-11 10 3 15-13-8-13 8 3-15-11-10 15-2z" fill="#ffc928"/>',
     jam: '<circle cx="200" cy="160" r="58" fill="#fff"/><path d="M200 160v-38M200 160l26 16" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="200" cy="160" r="7" fill="currentColor"/>',
+    cuaca: '<circle cx="168" cy="140" r="34" fill="#ffc928"/><path d="M180 196h70a28 28 0 0 0 0-56a40 40 0 0 0-76 10a24 24 0 0 0 6 46z" fill="#fff"/>',
+    senyum: '<circle cx="200" cy="160" r="58" fill="#fff"/><circle cx="180" cy="148" r="7" fill="currentColor"/><circle cx="220" cy="148" r="7" fill="currentColor"/><path d="M174 176q26 24 52 0" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>',
+    profesi: '<rect x="146" y="130" width="108" height="76" rx="10" fill="#fff"/><path d="M180 130v-14a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v14" fill="none" stroke="#fff" stroke-width="9"/><rect x="146" y="158" width="108" height="8" fill="currentColor" opacity=".35"/>',
     tumpuk: '<rect x="134" y="104" width="120" height="100" rx="8" fill="#fff" opacity=".5" transform="rotate(-8 194 154)"/><rect x="146" y="112" width="120" height="100" rx="8" fill="#fff" opacity=".75" transform="rotate(4 206 162)"/><rect x="140" y="116" width="120" height="100" rx="8" fill="#fff"/><path d="M158 146h84M158 166h84M158 186h50" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>',
   };
   const cover = (p) => `
