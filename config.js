@@ -51,6 +51,7 @@ window.TOKO = {
   produk: [
     {
       id: "worksheet-gratis",
+      foto: "foto/worksheet-gratis.jpg",
       judul: "Worksheet Gratis 10 Halaman",
       kategori: ["TK", "SD"],
       jenjang: "TK",
@@ -73,6 +74,7 @@ window.TOKO = {
     },
     {
       id: "calistung-tk",
+      foto: "foto/calistung-tk.jpg",
       judul: "Calistung Ceria TK",
       kategori: "TK",
       jenjang: "TK",
@@ -94,6 +96,7 @@ window.TOKO = {
     },
     {
       id: "matematika-sd1",
+      foto: "foto/matematika-sd1.jpg",
       judul: "Matematika Kelas 1 Semester 2",
       kategori: "SD",
       jenjang: "SD 1-3",
@@ -116,6 +119,7 @@ window.TOKO = {
     },
     {
       id: "english-vocab",
+      foto: "foto/english-vocab.jpg",
       judul: "English Vocabulary Fun",
       kategori: ["Bahasa Inggris", "SD"],
       jenjang: "SD 1-3",
@@ -137,6 +141,7 @@ window.TOKO = {
     },
     {
       id: "sains-sd4",
+      foto: "foto/sains-sd4.jpg",
       judul: "Sains Seru Kelas 4-6",
       kategori: "SD",
       jenjang: "SD 4-6",
@@ -158,6 +163,7 @@ window.TOKO = {
     },
     {
       id: "menulis-halus",
+      foto: "foto/menulis-halus.jpg",
       judul: "Menulis Halus Tegak Bersambung",
       kategori: "SD",
       jenjang: "SD 1-3",
@@ -174,6 +180,7 @@ window.TOKO = {
     },
     {
       id: "paket-sd1",
+      foto: "foto/paket-sd1.jpg",
       judul: "Paket Lengkap Kelas 1 SD",
       kategori: ["Paket Hemat", "SD"],
       jenjang: "SD 1-3",
@@ -194,6 +201,7 @@ window.TOKO = {
     },
     {
       id: "ramadan-ceria",
+      foto: "foto/ramadan-ceria.jpg",
       judul: "Ramadan Ceria",
       kategori: ["Islami", "TK", "SD"],
       jenjang: "TK",
@@ -215,6 +223,7 @@ window.TOKO = {
     },
     {
       id: "hijaiyah-seru",
+      foto: "foto/hijaiyah-seru.jpg",
       judul: "Belajar Hijaiyah Seru",
       kategori: ["Islami", "TK"],
       jenjang: "TK",
@@ -237,6 +246,7 @@ window.TOKO = {
     },
     {
       id: "mini-siap-sekolah",
+      foto: "foto/mini-siap-sekolah.jpg",
       judul: "Paket Mini Siap Sekolah",
       kategori: ["Paket Hemat", "TK"],
       jenjang: "TK",
@@ -259,6 +269,7 @@ window.TOKO = {
     },
     {
       id: "cuaca-musim",
+      foto: "foto/cuaca-musim.jpg",
       judul: "Cuaca dan Musim",
       kategori: "TK",
       jenjang: "TK",
@@ -275,6 +286,7 @@ window.TOKO = {
     },
     {
       id: "weather-seasons",
+      foto: "foto/weather-seasons.jpg",
       judul: "Weather and Seasons",
       kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",
@@ -291,6 +303,7 @@ window.TOKO = {
     },
     {
       id: "mengenali-perasaan",
+      foto: "foto/mengenali-perasaan.jpg",
       judul: "Mengenali Perasaanku",
       kategori: "TK",
       jenjang: "TK",
@@ -307,6 +320,7 @@ window.TOKO = {
     },
     {
       id: "everyone-feelings",
+      foto: "foto/everyone-feelings.jpg",
       judul: "Everyone Has Feelings",
       kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",
@@ -323,6 +337,7 @@ window.TOKO = {
     },
     {
       id: "mengenal-profesi",
+      foto: "foto/mengenal-profesi.jpg",
       judul: "Yuk, Mengenal Profesi!",
       kategori: "TK",
       jenjang: "TK",
@@ -339,6 +354,7 @@ window.TOKO = {
     },
     {
       id: "explore-jobs",
+      foto: "foto/explore-jobs.jpg",
       judul: "Let's Explore Jobs!",
       kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",

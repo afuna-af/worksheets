@@ -59,7 +59,8 @@
     profesi: '<rect x="146" y="130" width="108" height="76" rx="10" fill="#fff"/><path d="M180 130v-14a8 8 0 0 1 8-8h24a8 8 0 0 1 8 8v14" fill="none" stroke="#fff" stroke-width="9"/><rect x="146" y="158" width="108" height="8" fill="currentColor" opacity=".35"/>',
     tumpuk: '<rect x="134" y="104" width="120" height="100" rx="8" fill="#fff" opacity=".5" transform="rotate(-8 194 154)"/><rect x="146" y="112" width="120" height="100" rx="8" fill="#fff" opacity=".75" transform="rotate(4 206 162)"/><rect x="140" y="116" width="120" height="100" rx="8" fill="#fff"/><path d="M158 146h84M158 166h84M158 186h50" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>',
   };
-  const cover = (p) => `
+  const cover = (p) => p.foto ? `<img class="foto" src="${esc(p.foto)}" alt="Sampul ${esc(p.judul)}" loading="lazy">` : coverSvg(p);
+  const coverSvg = (p) => `
     <svg viewBox="0 0 400 300" role="img" aria-label="Sampul ${esc(p.judul)}" style="color:${esc(p.warna)}">
       <rect width="400" height="300" fill="${esc(p.warna)}"/>
       <g opacity=".13" fill="#fff"><circle cx="350" cy="40" r="80"/><circle cx="30" cy="290" r="70"/></g>
@@ -164,7 +165,7 @@
     const list = filtered();
     $("grid").innerHTML = list.map((p) => `
       <article class="card">
-        <button class="cover" type="button" data-open="${esc(p.id)}" aria-label="Lihat detail ${esc(p.judul)}">
+        <button class="cover${p.foto ? " has-foto" : ""}" type="button" data-open="${esc(p.id)}" aria-label="Lihat detail ${esc(p.judul)}">
           ${cover(p)}${soon(p) ? `<span class="tag soon">Segera hadir</span>` : p.label ? `<span class="tag">${esc(p.label)}</span>` : ""}
           ${prev(p).length ? `<span class="peek">Lihat ${prev(p).length} halaman contoh</span>` : ""}
         </button>
