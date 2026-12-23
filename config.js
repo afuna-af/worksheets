@@ -39,8 +39,8 @@ window.TOKO = {
   ga4: "", // contoh: "G-XXXXXXX"
   metaPixel: "", // contoh: "123456789012345"
 
-  kategori: ["Gratis", "Calistung", "Matematika", "Bahasa Inggris", "Sains", "Hijaiyah & Islami", "Tematik 4-6 tahun", "Paket mini", "Paket hemat"],
-  jenjang: ["TK", "SD 1-3", "SD 4-6"],
+  kategori: ["TK", "SD", "Bahasa Inggris", "Paket Hemat", "Islami"],
+  jenjang: [], // kosong = baris filter jenjang disembunyikan
 
   // Daftar produk. "checkout" = link pembayaran dari Lynk.id / Scalev / Mayar / Payhip.
   // warna = warna sampul; ikon = salah satu: abc, angka, globe, daun, tumpuk, pensil, bulan, jam, cuaca, senyum, profesi
@@ -52,7 +52,7 @@ window.TOKO = {
     {
       id: "worksheet-gratis",
       judul: "Worksheet Gratis 10 Halaman",
-      kategori: "Gratis",
+      kategori: ["TK", "SD"],
       jenjang: "TK",
       harga: 0,
       hargaCoret: 0,
@@ -74,7 +74,7 @@ window.TOKO = {
     {
       id: "calistung-tk",
       judul: "Calistung Ceria TK",
-      kategori: "Calistung",
+      kategori: "TK",
       jenjang: "TK",
       harga: 35000,
       hargaCoret: 0,
@@ -95,7 +95,7 @@ window.TOKO = {
     {
       id: "matematika-sd1",
       judul: "Matematika Kelas 1 Semester 2",
-      kategori: "Matematika",
+      kategori: "SD",
       jenjang: "SD 1-3",
       harga: 29000,
       hargaCoret: 0,
@@ -117,7 +117,7 @@ window.TOKO = {
     {
       id: "english-vocab",
       judul: "English Vocabulary Fun",
-      kategori: "Bahasa Inggris",
+      kategori: ["Bahasa Inggris", "SD"],
       jenjang: "SD 1-3",
       harga: 29000,
       hargaCoret: 0,
@@ -138,7 +138,7 @@ window.TOKO = {
     {
       id: "sains-sd4",
       judul: "Sains Seru Kelas 4-6",
-      kategori: "Sains",
+      kategori: "SD",
       jenjang: "SD 4-6",
       harga: 39000,
       hargaCoret: 0,
@@ -159,7 +159,7 @@ window.TOKO = {
     {
       id: "menulis-halus",
       judul: "Menulis Halus Tegak Bersambung",
-      kategori: "Calistung",
+      kategori: "SD",
       jenjang: "SD 1-3",
       harga: 25000,
       hargaCoret: 0,
@@ -175,7 +175,7 @@ window.TOKO = {
     {
       id: "paket-sd1",
       judul: "Paket Lengkap Kelas 1 SD",
-      kategori: "Paket hemat",
+      kategori: ["Paket Hemat", "SD"],
       jenjang: "SD 1-3",
       harga: 59000,
       hargaCoret: 83000, // total harga satuan: 29.000 + 25.000 + 29.000
@@ -195,7 +195,7 @@ window.TOKO = {
     {
       id: "ramadan-ceria",
       judul: "Ramadan Ceria",
-      kategori: "Hijaiyah & Islami",
+      kategori: ["Islami", "TK", "SD"],
       jenjang: "TK",
       harga: 19000,
       hargaCoret: 0,
@@ -216,7 +216,7 @@ window.TOKO = {
     {
       id: "hijaiyah-seru",
       judul: "Belajar Hijaiyah Seru",
-      kategori: "Hijaiyah & Islami",
+      kategori: ["Islami", "TK"],
       jenjang: "TK",
       harga: 25000,
       hargaCoret: 45000,
@@ -238,7 +238,7 @@ window.TOKO = {
     {
       id: "mini-siap-sekolah",
       judul: "Paket Mini Siap Sekolah",
-      kategori: "Paket mini",
+      kategori: ["Paket Hemat", "TK"],
       jenjang: "TK",
       harga: 15000,
       hargaCoret: 25000,
@@ -260,7 +260,7 @@ window.TOKO = {
     {
       id: "cuaca-musim",
       judul: "Cuaca dan Musim",
-      kategori: "Tematik 4-6 tahun",
+      kategori: "TK",
       jenjang: "TK",
       harga: 10000,
       hargaCoret: 0,
@@ -276,7 +276,7 @@ window.TOKO = {
     {
       id: "weather-seasons",
       judul: "Weather and Seasons",
-      kategori: "Tematik 4-6 tahun",
+      kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",
       harga: 10000,
       hargaCoret: 0,
@@ -292,7 +292,7 @@ window.TOKO = {
     {
       id: "mengenali-perasaan",
       judul: "Mengenali Perasaanku",
-      kategori: "Tematik 4-6 tahun",
+      kategori: "TK",
       jenjang: "TK",
       harga: 10000,
       hargaCoret: 0,
@@ -308,7 +308,7 @@ window.TOKO = {
     {
       id: "everyone-feelings",
       judul: "Everyone Has Feelings",
-      kategori: "Tematik 4-6 tahun",
+      kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",
       harga: 10000,
       hargaCoret: 0,
@@ -324,7 +324,7 @@ window.TOKO = {
     {
       id: "mengenal-profesi",
       judul: "Yuk, Mengenal Profesi!",
-      kategori: "Tematik 4-6 tahun",
+      kategori: "TK",
       jenjang: "TK",
       harga: 17000,
       hargaCoret: 0,
@@ -340,7 +340,7 @@ window.TOKO = {
     {
       id: "explore-jobs",
       judul: "Let's Explore Jobs!",
-      kategori: "Tematik 4-6 tahun",
+      kategori: ["Bahasa Inggris", "TK"],
       jenjang: "TK",
       harga: 17000,
       hargaCoret: 0,

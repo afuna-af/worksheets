@@ -4,6 +4,8 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const rp = (n) => "Rp" + Number(n).toLocaleString("id-ID");
   const state = { kat: "Semua", jen: "Semua", q: "", urut: "pop" };
+  const kats = (p) => [].concat(p.kategori || []);
+  const metaKat = (p) => [...kats(p).filter((k) => k !== "TK" && k !== "SD"), p.jenjang].join(" · ");
 
   /* ---------- Pelacakan (GA4 + Meta Pixel), hanya jika ID diisi ---------- */
   const track = (name, p = {}) => {
@@ -143,15 +145,16 @@
     });
   };
   chips($("chip-kat"), T.kategori, "kat");
-  chips($("chip-jen"), T.jenjang, "jen");
+  if (T.jenjang && T.jenjang.length) chips($("chip-jen"), T.jenjang, "jen");
+  else $("chip-jen").hidden = true;
 
   /* ---------- Katalog ---------- */
   const filtered = () => {
     const q = state.q.trim().toLowerCase();
     let list = T.produk.filter((p) =>
-      (state.kat === "Semua" || p.kategori === state.kat) &&
+      (state.kat === "Semua" || kats(p).includes(state.kat)) &&
       (state.jen === "Semua" || p.jenjang === state.jen) &&
-      (!q || [p.judul, p.ringkas, p.kategori, p.jenjang, ...(p.isi || [])].join(" ").toLowerCase().includes(q))
+      (!q || [p.judul, p.ringkas, ...kats(p), p.jenjang, ...(p.isi || [])].join(" ").toLowerCase().includes(q))
     );
     if (state.urut === "murah") list = [...list].sort((a, b) => a.harga - b.harga);
     if (state.urut === "mahal") list = [...list].sort((a, b) => b.harga - a.harga);
@@ -166,7 +169,7 @@
           ${prev(p).length ? `<span class="peek">Lihat ${prev(p).length} halaman contoh</span>` : ""}
         </button>
         <div class="card-b">
-          <p class="meta">${esc(p.kategori)} · ${esc(p.jenjang)} · <span class="a4tag">Cetak A4</span></p>
+          <p class="meta">${esc(metaKat(p))} · <span class="a4tag">Cetak A4</span></p>
           <h3>${esc(p.judul)}</h3>
           <p class="r">${esc(p.ringkas)}</p>
           <div class="price">${priceHtml(p)}</div>
@@ -245,7 +248,7 @@
     const p = byId(id);
     if (!p) return;
     $("d-cover").innerHTML = gallery(p);
-    $("d-meta").textContent = `${p.kategori} · ${p.jenjang} · ${p.halaman} halaman PDF ukuran A4`;
+    $("d-meta").textContent = `${metaKat(p)} · ${p.halaman} halaman PDF ukuran A4`;
     $("d-judul").textContent = p.judul;
     $("d-ringkas").textContent = p.ringkas;
     $("d-isi").innerHTML = (p.isi || []).map((x) => `<li>${esc(x)}</li>`).join("");
@@ -295,7 +298,7 @@
 
   /* ---------- Ekspor daftar produk ---------- */
   addEventListener("claude:export", (e) => e.detail.setRows("#grid", T.produk.map((p) => ({
-    Produk: p.judul, Kategori: p.kategori, Jenjang: p.jenjang, Harga: rp(p.harga), Halaman: p.halaman, "Link beli": p.checkout,
+    Produk: p.judul, Kategori: kats(p).join(", "), Jenjang: p.jenjang, Harga: rp(p.harga), Halaman: p.halaman, "Link beli": p.checkout,
   }))));
 
   render();
